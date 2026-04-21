@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Oswald, Montserrat, Lato } from "next/font/google";
+import "./tokens.css";
 import "./globals.css";
 
 const oswald = Oswald({
